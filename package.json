@@ -1,7 +1,7 @@
 {
   "name": "react-native-security-checker",
   "version": "0.1.0",
-  "description": "an Package that help checking app security",
+  "description": "A comprehensive React Native security checker that detects jailbreak, root, emulators, hooks, tampering, and other security threats",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
   "exports": {
@@ -43,7 +43,16 @@
   "keywords": [
     "react-native",
     "ios",
-    "android"
+    "android",
+    "security",
+    "jailbreak",
+    "root",
+    "emulator",
+    "detection",
+    "anti-tamper",
+    "anti-debug",
+    "hook-detection",
+    "virtual-environment"
   ],
   "repository": {
     "type": "git",
